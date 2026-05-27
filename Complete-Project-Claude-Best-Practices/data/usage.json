@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "startedAt": "2026-02-10T21:25:03.753Z",
+  "lastUpdatedAt": "2026-02-11T03:53:02.895Z",
+  "endpoints": {
+    "generate": {
+      "count": 6,
+      "totalDurationMs": 8905,
+      "errors": 1
+    },
+    "upload": {
+      "count": 0,
+      "totalDurationMs": 0,
+      "errors": 0
+    },
+    "enhance": {
+      "count": 0,
+      "totalDurationMs": 0,
+      "errors": 0
+    },
+    "export": {
+      "count": 5,
+      "totalDurationMs": 4231,
+      "errors": 0
+    },
+    "speakerNotes": {
+      "count": 4,
+      "totalDurationMs": 15225,
+      "errors": 0
+    },
+    "providerSwitch": {
+      "count": 0,
+      "totalDurationMs": 0,
+      "errors": 0
+    }
+  },
+  "totals": {
+    "slidesGenerated": 17,
+    "aiEnhancements": 5,
+    "errors": 1
+  },
+  "ai": {
+    "openai": {
+      "count": 4,
+      "errors": 0
+    },
+    "ollama": {
+      "count": 0,
+      "errors": 0
+    }
+  },
+  "exports": {
+    "pdf": 2,
+    "html": 2,
+    "markdown": 0,
+    "json": 1
+  },
+  "themes": {
+    "default": 0,
+    "dark": 3,
+    "blue": 1,
+    "green": 1
+  }
+}

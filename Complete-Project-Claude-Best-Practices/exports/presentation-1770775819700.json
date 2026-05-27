@@ -1,0 +1,40 @@
+{
+  "slides": [
+    {
+      "id": 1,
+      "content": "<h1 id=\"sample-business-presentation\" class=\"slide-heading level-1\">Sample Business Presentation</h1><h2 id=\"our-company-vision\" class=\"slide-heading level-2\">Our Company Vision</h2><ul class=\"slide-list\"><li>Innovation in technology</li>\n<li>Customer-first approach</li>\n<li>Sustainable growth</li>\n</ul>",
+      "markdown": "# Sample Business Presentation\n\n## Our Company Vision\n- Innovation in technology\n- Customer-first approach\n- Sustainable growth",
+      "title": "Sample Business Presentation",
+      "type": "title"
+    },
+    {
+      "id": 2,
+      "content": "<h1 id=\"market-analysis\" class=\"slide-heading level-1\">Market Analysis</h1><h2 id=\"current-trends\" class=\"slide-heading level-2\">Current Trends</h2><ul class=\"slide-list\"><li>Digital transformation accelerating</li>\n<li>Remote work becoming standard</li>\n<li>AI integration in business processes</li>\n</ul><h2 id=\"opportunities\" class=\"slide-heading level-2\">Opportunities</h2><ul class=\"slide-list\"><li>Emerging markets expansion</li>\n<li>Product diversification</li>\n<li>Strategic partnerships</li>\n</ul>",
+      "markdown": "# Market Analysis\n\n## Current Trends\n- Digital transformation accelerating\n- Remote work becoming standard\n- AI integration in business processes\n\n## Opportunities\n- Emerging markets expansion\n- Product diversification\n- Strategic partnerships",
+      "title": "Market Analysis",
+      "type": "title"
+    },
+    {
+      "id": 3,
+      "content": "<h1 id=\"our-solution\" class=\"slide-heading level-1\">Our Solution</h1><h2 id=\"key-features\" class=\"slide-heading level-2\">Key Features</h2><pre class=\"slide-code\"><code class=\"\">✓ Scalable architecture\n✓ Real-time analytics  \n✓ Secure data handling\n✓ Cross-platform support</code></pre><h2 id=\"benefits\" class=\"slide-heading level-2\">Benefits</h2><ul class=\"slide-list\"><li><strong>Performance</strong>: 50% faster processing</li>\n<li><strong>Security</strong>: Enterprise-grade protection</li>\n<li><strong>Usability</strong>: Intuitive interface design</li>\n</ul>",
+      "markdown": "# Our Solution\n\n## Key Features\n```\n✓ Scalable architecture\n✓ Real-time analytics  \n✓ Secure data handling\n✓ Cross-platform support\n```\n\n## Benefits\n- **Performance**: 50% faster processing\n- **Security**: Enterprise-grade protection\n- **Usability**: Intuitive interface design",
+      "title": "Our Solution",
+      "type": "title"
+    },
+    {
+      "id": 4,
+      "content": "<h1 id=\"next-steps\" class=\"slide-heading level-1\">Next Steps</h1><h2 id=\"implementation-plan\" class=\"slide-heading level-2\">Implementation Plan</h2><ol class=\"slide-list\"><li><strong>Phase 1</strong>: Core system deployment</li>\n<li><strong>Phase 2</strong>: Feature enhancement</li>\n<li><strong>Phase 3</strong>: Market expansion</li>\n</ol><h2 id=\"timeline\" class=\"slide-heading level-2\">Timeline</h2><ul class=\"slide-list\"><li>Q1: Development completion</li>\n<li>Q2: Beta testing phase</li>\n<li>Q3: Full market launch</li>\n</ul><p class=\"slide-paragraph\"><strong>Thank you for your attention!</strong></p>",
+      "markdown": "# Next Steps\n\n## Implementation Plan\n1. **Phase 1**: Core system deployment\n2. **Phase 2**: Feature enhancement\n3. **Phase 3**: Market expansion\n\n## Timeline\n- Q1: Development completion\n- Q2: Beta testing phase\n- Q3: Full market launch\n\n**Thank you for your attention!**",
+      "title": "Next Steps",
+      "type": "title"
+    }
+  ],
+  "theme": "dark",
+  "metadata": {
+    "totalSlides": 4,
+    "generatedAt": "2026-02-11T01:59:54.781Z",
+    "enhanced": false
+  },
+  "exportedAt": "2026-02-11T02:10:19.700Z",
+  "version": "1.0"
+}

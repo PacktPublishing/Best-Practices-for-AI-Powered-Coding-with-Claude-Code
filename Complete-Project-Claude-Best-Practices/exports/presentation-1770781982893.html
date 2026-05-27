@@ -1,0 +1,228 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Generated Slide Presentation</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #166534;
+            color: #fff;
+            overflow: hidden;
+        }
+        
+        .presentation-container {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .slide {
+            width: 90%;
+            max-width: 1000px;
+            height: 80%;
+            max-height: 700px;
+            padding: 60px;
+            display: none;
+            flex-direction: column;
+            justify-content: center;
+            background: #166534;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border: 2px solid #4ade80;
+        }
+        
+        .slide.active {
+            display: flex;
+        }
+        
+        .slide h1 {
+            font-size: 3em;
+            margin-bottom: 0.5em;
+            color: #4ade80;
+            text-align: center;
+        }
+        
+        .slide h2 {
+            font-size: 2.2em;
+            margin-bottom: 0.8em;
+            color: #4ade80;
+            border-bottom: 2px solid #4ade80;
+            padding-bottom: 0.3em;
+        }
+        
+        .slide h3 {
+            font-size: 1.8em;
+            margin-bottom: 0.6em;
+            color: #fff;
+        }
+        
+        .slide p {
+            font-size: 1.3em;
+            line-height: 1.6;
+            margin-bottom: 1em;
+        }
+        
+        .slide ul, .slide ol {
+            font-size: 1.2em;
+            line-height: 1.8;
+            margin-left: 2em;
+            margin-bottom: 1em;
+        }
+        
+        .slide li {
+            margin-bottom: 0.5em;
+        }
+        
+        .slide pre {
+            background: rgba(0,0,0,0.1);
+            padding: 1.5em;
+            border-radius: 8px;
+            margin: 1em 0;
+            overflow-x: auto;
+            border-left: 4px solid #4ade80;
+        }
+        
+        .slide code {
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+        }
+        
+        .controls {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+        }
+        
+        .btn {
+            background: #4ade80;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+        }
+        
+        .btn:hover {
+            opacity: 0.8;
+        }
+        
+        .slide-counter {
+            position: fixed;
+            bottom: 20px;
+            left: 20px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 10px 15px;
+            border-radius: 5px;
+            font-size: 1em;
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation-container">
+        
+      <div class="slide slide-title" data-slide-id="1">
+        <div class="slide-content">
+          <h1 id="sample-business-presentation" class="slide-heading level-1">Sample Business Presentation</h1><h2 id="our-company-vision" class="slide-heading level-2">Our Company Vision</h2><ul class="slide-list"><li>Innovation in technology</li>
+<li>Customer-first approach</li>
+<li>Sustainable growth</li>
+</ul>
+        </div>
+      </div>
+    
+
+      <div class="slide slide-title" data-slide-id="2">
+        <div class="slide-content">
+          <h1 id="market-analysis" class="slide-heading level-1">Market Analysis</h1><h2 id="current-trends" class="slide-heading level-2">Current Trends</h2><ul class="slide-list"><li>Digital transformation accelerating</li>
+<li>Remote work becoming standard</li>
+<li>AI integration in business processes</li>
+</ul><h2 id="opportunities" class="slide-heading level-2">Opportunities</h2><ul class="slide-list"><li>Emerging markets expansion</li>
+<li>Product diversification</li>
+<li>Strategic partnerships</li>
+</ul>
+        </div>
+      </div>
+    
+
+      <div class="slide slide-title" data-slide-id="3">
+        <div class="slide-content">
+          <h1 id="our-solution" class="slide-heading level-1">Our Solution</h1><h2 id="key-features" class="slide-heading level-2">Key Features</h2><pre class="slide-code"><code class="">✓ Scalable architecture
+✓ Real-time analytics  
+✓ Secure data handling
+✓ Cross-platform support</code></pre><h2 id="benefits" class="slide-heading level-2">Benefits</h2><ul class="slide-list"><li><strong>Performance</strong>: 50% faster processing</li>
+<li><strong>Security</strong>: Enterprise-grade protection</li>
+<li><strong>Usability</strong>: Intuitive interface design</li>
+</ul>
+        </div>
+      </div>
+    
+
+      <div class="slide slide-title" data-slide-id="4">
+        <div class="slide-content">
+          <h1 id="next-steps" class="slide-heading level-1">Next Steps</h1><h2 id="implementation-plan" class="slide-heading level-2">Implementation Plan</h2><ol class="slide-list"><li><strong>Phase 1</strong>: Core system deployment</li>
+<li><strong>Phase 2</strong>: Feature enhancement</li>
+<li><strong>Phase 3</strong>: Market expansion</li>
+</ol><h2 id="timeline" class="slide-heading level-2">Timeline</h2><ul class="slide-list"><li>Q1: Development completion</li>
+<li>Q2: Beta testing phase</li>
+<li>Q3: Full market launch</li>
+</ul><p class="slide-paragraph"><strong>Thank you for your attention!</strong></p>
+        </div>
+      </div>
+    
+    </div>
+    
+    <div class="controls">
+        <button class="btn" onclick="prevSlide()">Previous</button>
+        <button class="btn" onclick="nextSlide()">Next</button>
+    </div>
+    
+    <div class="slide-counter">
+        <span id="current-slide">1</span> / <span id="total-slides">4</span>
+    </div>
+    
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+        
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            currentSlide = (n + totalSlides) % totalSlides;
+            slides[currentSlide].classList.add('active');
+            document.getElementById('current-slide').textContent = currentSlide + 1;
+        }
+        
+        function nextSlide() {
+            showSlide(currentSlide + 1);
+        }
+        
+        function prevSlide() {
+            showSlide(currentSlide - 1);
+        }
+        
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowRight' || e.key === ' ') {
+                nextSlide();
+            } else if (e.key === 'ArrowLeft') {
+                prevSlide();
+            }
+        });
+        
+        showSlide(0);
+    </script>
+</body>
+</html>
